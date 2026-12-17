@@ -1,0 +1,31 @@
+# ŚB 1.7 — consolidated audit, 2026-12-17
+
+## Scope and evidence
+Primary source: https://vedabase.io/en/library/sb/1/7/ . All 58 numbered translations (56 source passages) consulted. Combined pages 13-14 and 53-54. Existing chapter source inspected; not an independent peer review or exhaustive audit of all site files.
+
+## Translation review
+1–11: inquiry, hermitage, meditation, revelation, conditioning, remedy, hearing, transmission, inquiry, ātmārāma, Śukadeva. Clarified 11.
+12–18: narration scope, offense, grief, promise, pursuit, fear. Clarified 12 and 16.
+19–32: crisis, prayer, guidance, reverence, resolution. Clarified quiz chronology at 29.
+33–40: capture, instruction, accountability, restraints, consequences, promise, offense, examination.
+41–51: return, respect, appeal, gratitude, family continuity, restraint, empathy, governance, endorsement, agreement, dissent.
+52–58: transition, competing obligations, resolution, expulsion, penalty, rites.
+Editorial reflections remain distinct from translations.
+
+## Selected purports
+Reviewed individual Vedabase pages 4,5,6,7,10,19,22,23,24,25,40,47,49,55. Ten existing short quotation excerpts located in cited purports (two at 22); 19 is a sentence fragment. Remaining purports not individually reviewed. No claim of exhaustive commentary coverage.
+
+## Sanskrit
+Normalized displayed forms at 40,47,49. Existing index is selected, not exhaustive.
+
+## Cross-canto
+Reviewed destinations 8.3.1, 7.9.15, 9.5.9, 3.9.30, 3.15.43, 7.9.1, 10.29.18. Reclassified Śukadeva/Kumāras as explicit in 1.7.10. Arjuna/Prahlāda and Arjuna/gopīs explicitly connected in 1.7.40; destination references are contextual, not definitive identification of tests. Canto 10 commentary authorship must not be attributed automatically to Prabhupāda.
+
+## Quiz
+20 questions inspected against chapter translation. Preserved interface, improved distractors in bhakti question, changed Śukadeva example reference to 11 (10 supplies principle), clarified chronology of 29. No browser test performed.
+
+## Site changes
+Added chapter navigation shortcuts, corrected Sanskrit filter visibility logic, added audit status and report link. Existing diagrams retained. Source commit 74d4152c3fa22da620038897b05b066229aa5275.
+
+## Outstanding gates
+Exhaustive individual purport review; complete line-by-line review of all chapter markup and other pilot pages; independent editorial review; live deployment and browser testing including mobile; copyright/permissions review for public quotations and future artwork. Do not mark Golden Chapter fully certified until these gates are met.

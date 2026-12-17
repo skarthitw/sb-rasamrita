@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+interface Props {chapterLabel:string;chapterNumber:number;verseCount:number;n:number;passage:string;study?:{title:string;observation:string;reflection:string};purport?:{status:string;teaching:string;concepts:string;sources:string};source:string;chapter:string;anchor:string;versePath:string}
+const {chapterLabel,chapterNumber,verseCount,n,passage,study,purport,source,chapter,anchor,versePath}=Astro.props;
+const verseUrl=(v:number)=>versePath+v+'/';
+---
+<Base title={'ŚB '+chapterLabel+'.'+n+' — '+study?.title}>
+<section class="verse-hero"><div class="narrow"><a href={chapter+'#verse-atlas'}>← Chapter {chapterNumber} · All verses</a><p class="verse-reference">ŚB {chapterLabel}.{n}</p><h1>{study?.title}</h1>{passage.includes('-')&&<p>Combined source passage: ŚB {chapterLabel}.{passage}</p>}</div></section>
+<section class="section verse-reading"><div class="narrow">
+<nav class="verse-controls" aria-label="Verse navigation">{n>1?<a href={verseUrl(n-1)}>← Previous</a>:<span/>}<a href={chapter+'#verse-atlas'}>Verse atlas</a>{n<verseCount?<a href={verseUrl(n+1)}>Next →</a>:<span/>}</nav>
+<article class="verse-paper">
+<section><h2>What happened?</h2><p>{study?.observation}</p></section>
+{purport?.teaching&&purport.status!=='Chapter colophon only'&&<section><h2>What can we discover?</h2><p>{purport.teaching}</p>{purport.concepts&&<p class="verse-terms"><strong>Key concepts &amp; personalities:</strong> {purport.concepts}</p>}{purport.sources&&!/^No specific/.test(purport.sources)&&<p class="verse-terms"><strong>Supporting sources recorded:</strong> {purport.sources}</p>}</section>}
+<section><h2>What can we learn?</h2><p>{study?.reflection}</p></section>
+<section class="verse-source"><a href={source}>Read the original verse and commentary on Vedabase ↗</a>{purport?.status==='No separate purport'&&<p>No separate purport recorded for this passage.</p>}{purport?.status==='Chapter colophon only'&&<p>Chapter colophon.</p>}<p class="verse-note">Editorial observations and reflections from the existing research pilot. Scriptural validation remains pending.</p><a class="context-link" href={chapter+'#'+anchor}>Explore this passage in the chapter study →</a></section>
+</article>
+<nav class="verse-controls" aria-label="Continue reading">{n>1?<a href={verseUrl(n-1)}>← ŚB {chapterLabel}.{n-1}</a>:<span/>}<a href={chapter+'#verse-atlas'}>All verses</a>{n<verseCount?<a href={verseUrl(n+1)}>ŚB {chapterLabel}.{n+1} →</a>:<span/>}</nav>
+</div></section></Base>
+<style>
+.verse-hero{background:#173b30;color:#fff4da;padding:30px 0}.verse-hero a{color:#e5c78f;font-size:.85rem}.verse-hero h1{color:#fff4da;margin:6px 0;font-size:clamp(1.8rem,4vw,2.8rem)}.verse-reference{color:#e5c78f;font-weight:700;letter-spacing:.08em;margin:18px 0 0}.verse-reading{padding:24px 0 40px}.verse-reading .narrow{max-width:780px}.verse-controls{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:.9rem;padding:10px 0}.verse-paper{background:#fffdf8;border:1px solid #e0d2b8;border-radius:12px;padding:8px 28px;margin:12px 0}.verse-paper section{padding:20px 0;border-bottom:1px solid #e8e0d2}.verse-paper section:last-child{border-bottom:0}.verse-paper h2{font-size:1.3rem;color:#173b30;margin:0 0 10px}.verse-paper p{margin:0;line-height:1.7}.verse-paper .verse-terms{font-size:.88rem;color:#53665b;margin-top:10px}.verse-source a{font-weight:700}.verse-paper .verse-note{font-size:.8rem;color:#63776d;margin:10px 0}.context-link{font-size:.85rem}@media(max-width:600px){.verse-paper{padding:4px 18px}.verse-paper section{padding:16px 0}.verse-hero{padding:22px 0}}
+</style>

@@ -1,0 +1,5 @@
+---
+interface Props {reference:string;verseCount:number;versePath:string;highlights:number[]}
+const {reference,verseCount,versePath,highlights}=Astro.props;
+---
+<h2 id="verse-atlas">Verse atlas</h2><p>Open any verse in its dedicated study workspace. Combined verses share an original source passage. Research remains introductory.</p><div class="verse-atlas">{Array.from({length:verseCount},(_,i)=>i+1).map(n=><a class:list={['verse-tile',highlights.includes(n)&&'key-verse']} href={versePath+n+'/'} aria-label={'Study '+reference+'.'+n}>{n}</a>)}</div><p class="muted">Gold tiles mark selected study anchors.</p>

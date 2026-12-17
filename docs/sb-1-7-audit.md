@@ -44,3 +44,7 @@ Original chapter index https://vedabase.io/en/library/sb/1/7/ and Sanskrit at ht
 - https://vedabase.io/en/library/sb/1/7/40/ — purport explicitly names gopīs and Prahlāda as examples of tests, without destination verse numbers.
 - https://vedabase.io/en/library/sb/1/7/7/ — Bhagavad-gītā and Kaumudī both named; hearing quotation matches.
 All three pages carry BBT copyright notices. Vedabase's permission does not establish permission for this project. Exhaustive purport audit and browser tests remain open.
+
+
+## Project decision — 2026-12-17
+User approved deferring remaining ŚB 1.7 validation while prioritizing overall site framework and visual experience. Open items: exhaustive purport revalidation and supporting-source inventory; rendered browser and interactive testing; publication permissions; independent editorial approval; deployment verification. Earlier verification claims require reproducible evidence before certification. Chapter remains an uncertified research pilot. Resume these checks before final certification.

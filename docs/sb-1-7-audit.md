@@ -33,3 +33,7 @@ Exhaustive individual purport review; complete line-by-line review of all chapte
 
 ## Forensic recheck — 2026-12-17
 Fresh Vedabase pages inspected: 4, 5, 6, 7, 10, 19, 22, 23, 40, 47, 55; and 15, 17, 21, 28, 29, 38, 50, 51, 57, 58. All ten displayed short quotations match the source wording. Nine absent purports and the colophon confirmed. Missing Bhagavad-gītā work-level references at 7 and 23 added to register and website. Static literal anchor scan: missing ["opening-verse-1","opening-verse-4","opening-verse-5","opening-verse-6","opening-verse-7","opening-verse-8","opening-verse-10"], duplicate [] (dynamic anchors not assessed). Remaining 35 substantive purports, quiz answers, cross-canto destinations, full link and browser tests, permissions and independent editorial review not freshly audited. No final certification.
+
+
+## Fresh validation — quiz and cross-canto destinations
+Original chapter index https://vedabase.io/en/library/sb/1/7/ and Sanskrit at https://vedabase.io/en/library/sb/1/7/23/ checked against all 20 answer keys in the Astro source. No incorrect keys found; clarified the Sukadeva question to distinguish verses 10 and 11. All seven cross-canto destination pages reopened: 8.3.1, 7.9.15, 9.5.9, 3.9.30, 3.15.43, 7.9.1, 10.29.18. First five support the intended thematic comparison; last two are contextual reading suggestions, not exact test citations. Source-side attribution still requires rechecking 1.7.10 and 40. Browser testing, permissions and exhaustive purport review remain open.

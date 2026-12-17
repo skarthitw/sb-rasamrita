@@ -1,0 +1,11 @@
+---
+import VerseReading from '../../../components/VerseReading.astro';
+import {studies} from '../../../data/chapter-1-2';
+export function getStaticPaths(){return Array.from({length:34},(_,i)=>({params:{number:String(i+1)}}));}
+const n=Number(Astro.params.number);
+const key=n===29?28:n;
+const passage=key===28?'28-29':String(key);
+const study=studies.find(s=>s.n===key);
+const base=import.meta.env.BASE_URL;
+---
+<VerseReading chapterLabel="1.2" chapterNumber={2} verseCount={34} n={n} passage={passage} study={study} source={'https://vedabase.io/en/library/sb/1/2/'+passage+'/'} chapter={base+'chapter/1-2/'} anchor="story-map" versePath={base+'verse/1-2/'}/>

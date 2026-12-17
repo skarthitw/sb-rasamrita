@@ -1,0 +1,9 @@
+---
+import ChapterReading from '../../../components/ChapterReading.astro';
+const base=import.meta.env.BASE_URL;
+const groups=[{title:'Overview',description:'Chapter orientation',links:[{label:'Teaching map',id:'story-map'}]},{title:'Verses',description:'Individual study',links:[{label:'Verse atlas',id:'verse-atlas'}]}];
+const movements=[['1–5','The art of spiritual inquiry',1],['6–15','Purpose of dharma and human life',6],['16–22','The unfolding of devotional practice',16],['23–27','Worship and the modes',23],['28–34','Kṛṣṇa as the ultimate goal and source',28]] as const;
+---
+<ChapterReading reference="ŚB 1.2" title="Divinity and Divine Service" description="From sincere inquiry to steady devotion and realization." verseCount={34} versePath={base+'verse/1-2/'} source="https://vedabase.io/en/library/sb/1/2/" highlights={[6,7,8,10,11,13,16,17,18,19,20,21,28,29]} groups={groups} status="Introductory study · purport research pending">
+<div slot="overview"><h2 id="story-map">Five movements of the teaching</h2><div class="grid grid-2">{movements.map(([range,title,n])=><article class="card"><small class="kicker">ŚB 1.2.{range}</small><h3>{title}</h3><a href={base+'verse/1-2/'+n+'/'}>Begin study →</a></article>)}</div><p class="source-note">Editorial teaching map and verse prompts based on the chapter translation. Detailed purport research, cross-references and quizzes are not yet populated.</p></div>
+</ChapterReading>

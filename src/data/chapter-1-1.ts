@@ -177,3 +177,132 @@ export const purports=[
     "status": "Selected purport insight reviewed"
   }
 ];
+
+purports.push(...[
+  {
+    "n": 6,
+    "teaching": "Scriptural understanding matures through receptive hearing and faithful explanation, not reading alone.",
+    "concepts": "Śravaṇa, kīrtana",
+    "sources": "Mahābhārata; Rāmāyaṇa",
+    "status": "Selected insight checked against Vedabase purport excerpt"
+  },
+  {
+    "n": 7,
+    "teaching": "A Bhāgavatam teacher needs philosophical breadth; Vyāsa is identified as an empowered incarnation.",
+    "concepts": "Vyāsāsana, Vyāsa",
+    "sources": "Vedānta-sūtra",
+    "status": "Selected insight checked against Vedabase purport excerpt"
+  },
+  {
+    "n": 8,
+    "teaching": "Sūta’s receptive discipleship earned the confidence of his teachers and the sages.",
+    "concepts": "Guru, discipleship",
+    "sources": "",
+    "status": "Selected insight checked against Vedabase purport excerpt"
+  },
+  {
+    "n": 9,
+    "teaching": "The ācāryas prioritize spiritual welfare; the sages seek an accessible summary suited to Kali-yuga.",
+    "concepts": "Śreyas, compassion",
+    "sources": "Bhagavad-gītā",
+    "status": "Selected insight checked against Vedabase purport excerpt"
+  },
+  {
+    "n": 10,
+    "teaching": "The decline of spiritual priorities and social institutions motivates the sages to seek a remedy for humanity.",
+    "concepts": "Kali-yuga, welfare",
+    "sources": "",
+    "status": "Selected insight checked against Vedabase purport excerpt"
+  },
+  {
+    "n": 11,
+    "teaching": "The difficulty of observing traditional social and spiritual disciplines in Kali motivates the search for an accessible essence.",
+    "concepts": "Varṇāśrama, spiritual emancipation",
+    "sources": "",
+    "status": "Selected insight checked against Vedabase purport excerpt"
+  },
+  {
+    "n": 12,
+    "teaching": "The Lord protects the sātvatas, servants of the Absolute Truth; Vasudeva symbolizes the transcendental condition of divine appearance.",
+    "concepts": "Bhagavān, sātvata, Vasudeva",
+    "sources": "",
+    "status": "Selected insight checked against Vedabase purport excerpt"
+  },
+  {
+    "n": 13,
+    "teaching": "Proper spiritual discourse makes the Lord’s appearance, names and deeds intelligible and supports realization.",
+    "concepts": "Hearing, avatāra",
+    "sources": "",
+    "status": "Selected insight checked against Vedabase purport excerpt"
+  },
+  {
+    "n": 14,
+    "teaching": "The holy name possesses the Lord’s potency because it is nondifferent from Him; even involuntary utterance can aid liberation.",
+    "concepts": "Nāma, liberation",
+    "sources": "",
+    "status": "Selected insight checked against Vedabase purport excerpt"
+  },
+  {
+    "n": 15,
+    "teaching": "The pure devotee is honored as the Lord’s representative for delivering conditioned souls; the disciple remains a servant of the servant.",
+    "concepts": "Guru, humility",
+    "sources": "",
+    "status": "Selected insight checked against Vedabase purport excerpt"
+  },
+  {
+    "n": 16,
+    "teaching": "Prabhupāda connects genuine peace with understanding Kṛṣṇa and glorifying His deeds rather than relying solely on worldly plans.",
+    "concepts": "Peace, hari-kathā",
+    "sources": "",
+    "status": "Selected insight checked against Vedabase purport excerpt"
+  },
+  {
+    "n": 17,
+    "teaching": "The purport distinguishes incarnations associated with material administration from transcendental incarnations and identifies Kṛṣṇa as their source.",
+    "concepts": "Avatāra, Kṛṣṇa",
+    "sources": "",
+    "status": "Selected insight checked against Vedabase purport excerpt"
+  },
+  {
+    "n": 18,
+    "teaching": "Divine pastimes benefit not only their original witnesses but also those who subsequently hear them.",
+    "concepts": "Līlā, hearing",
+    "sources": "",
+    "status": "Selected insight checked against Vedabase purport excerpt"
+  },
+  {
+    "n": 19,
+    "teaching": "The purport contrasts the lasting relish of personal devotional narration with dissatisfaction in impersonal realization.",
+    "concepts": "Rasa, personalism",
+    "sources": "Bhagavad-gītā",
+    "status": "Selected insight checked against Vedabase purport excerpt"
+  },
+  {
+    "n": 20,
+    "teaching": "Kṛṣṇa’s parents retain their loving parental relationship even when He performs extraordinary feats.",
+    "concepts": "Vātsalya, līlā",
+    "sources": "",
+    "status": "Selected insight checked against Vedabase purport excerpt"
+  },
+  {
+    "n": 21,
+    "teaching": "Caitanya’s mission of sharing Kṛṣṇa’s message includes grounding oneself in the Gītā before deeper Bhāgavatam study.",
+    "concepts": "Preaching, Bhāgavata-dharma",
+    "sources": "Bhagavad-gītā",
+    "status": "Selected insight checked against Vedabase purport excerpt"
+  },
+  {
+    "n": 22,
+    "teaching": "Sūta or his authentic representative is the captain; the Gītā and Bhāgavatam constitute the vessel for crossing Kali.",
+    "concepts": "Guru, scripture",
+    "sources": "Bhagavad-gītā",
+    "status": "Selected insight checked against Vedabase purport excerpt"
+  },
+  {
+    "n": 23,
+    "teaching": "The Bhāgavatam represents the Lord through transcendental sound and embodies spiritual knowledge and dharma.",
+    "concepts": "Śabda, dharma",
+    "sources": "",
+    "status": "Selected insight checked against Vedabase purport excerpt"
+  }
+]);

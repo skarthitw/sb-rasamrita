@@ -1,6 +1,6 @@
 # Purport Intelligence Register — ŚB 1.7
 
-56 source passages. Current review confirms six purports; 14 earlier studies are recorded separately and not independently revalidated in this pass. Blank fields are not evidence of absence. Editorial summaries, not quotations.
+56 source passages. Current reviews confirm ten purports; 14 earlier studies are recorded separately and not independently revalidated in this pass. One passage (15) has no separate purport; 17 could not be retrieved. Blank fields are not evidence of absence. Editorial summaries, not quotations.
 
 | Passage | Status | Central teaching | Concepts / personalities | Supporting source named |
 |---|---|---|---|---|
@@ -15,12 +15,12 @@
 | [9](https://vedabase.io/en/library/sb/1/7/9/) | Confirmed present · current review | The Bhāgavatam offers further spiritual study even to self-realized sages. | ātmārāma; karmī |  |
 | [10](https://vedabase.io/en/library/sb/1/7/10/) | Previously studied · recheck pending |  |  |  |
 | [11](https://vedabase.io/en/library/sb/1/7/11/) | Confirmed present · current review | Association with pure devotees draws even liberated souls toward personal devotion. | Śukadeva; Vyāsa; Nārada; viṣṇu-jana | Brahma-vaivarta Purāṇa (no verse specified) |
-| [12](https://vedabase.io/en/library/sb/1/7/12/) | Not individually inspected |  |  |  |
-| [13-14](https://vedabase.io/en/library/sb/1/7/13-14/) | Not individually inspected |  |  |  |
-| [15](https://vedabase.io/en/library/sb/1/7/15/) | Not individually inspected |  |  |  |
-| [16](https://vedabase.io/en/library/sb/1/7/16/) | Not individually inspected |  |  |  |
+| [12](https://vedabase.io/en/library/sb/1/7/12/) | Confirmed present · current review | Prabhupāda stresses that accounts of the Lord and His pure devotees are inseparable, and that the first nine cantos prepare readers for the Tenth. | Kṛṣṇa; Pāṇḍavas; Caitanya | Purāṇas; Mahābhārata |
+| [13-14](https://vedabase.io/en/library/sb/1/7/13-14/) | Confirmed present · current review | The Gītā conveys the Lord’s own words; the Bhāgavatam narrates His activities. Caitanya encourages realization and dissemination of both. | Kṛṣṇa; Caitanya | Bhagavad-gītā; Śrīmad-Bhāgavatam |
+| [15](https://vedabase.io/en/library/sb/1/7/15/) | No separate purport | | | |
+| [16](https://vedabase.io/en/library/sb/1/7/16/) | Confirmed present · current review | The purport distinguishes inherited social identity from conduct and explains Arjuna’s promise in the context of the aggressor’s wrongdoing. | brahma-bandhu; ātatāyin; Arjuna | No specific citation named |
 | [17](https://vedabase.io/en/library/sb/1/7/17/) | Not individually inspected |  |  |  |
-| [18](https://vedabase.io/en/library/sb/1/7/18/) | Not individually inspected |  |  |  |
+| [18](https://vedabase.io/en/library/sb/1/7/18/) | Confirmed present · current review | Prabhupāda explains alternative readings kaḥ and arkaḥ, relating the comparison to Brahmā or Sūrya respectively. | Brahmā; Śiva; Sūrya; Vidyunmālī | Vāmana Purāṇa (work-level reference) |
 | [19](https://vedabase.io/en/library/sb/1/7/19/) | Previously studied · recheck pending |  |  |  |
 | [20](https://vedabase.io/en/library/sb/1/7/20/) | Not individually inspected |  |  |  |
 | [21](https://vedabase.io/en/library/sb/1/7/21/) | Not individually inspected |  |  |  |

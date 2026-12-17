@@ -1,6 +1,6 @@
 # Purport Intelligence Register — ŚB 1.7
 
-56 source passages. Current reviews record 32 purport studies; 14 earlier studies now have source-extract rechecks and populated teaching, concept and reference fields; exhaustive quotation and reference verification remains pending. Nine passages (15, 17, 21, 28, 29, 38, 50, 51, 57) are recorded without separate purports; 58 is a colophon. Earlier batch findings remain subject to revalidation. Blank fields are not evidence of absence. Editorial summaries, not quotations.
+56 source passages. Current reviews record 32 purport studies; 14 earlier studies now have source-extract rechecks and populated teaching, concept and reference fields; exhaustive quotation and reference verification remains pending. Nine passages (15, 17, 21, 28, 29, 38, 50, 51, 57) are recorded without separate purports; 58 is a colophon. Nine no-purport classifications and the colophon independently confirmed on 2026-12-17. Remaining earlier batch findings are subject to revalidation. Blank fields are not evidence of absence. Editorial summaries, not quotations.
 
 | Passage | Status | Central teaching | Concepts / personalities | Supporting source named |
 |---|---|---|---|---|
@@ -10,7 +10,7 @@
 | [4](https://vedabase.io/en/library/sb/1/7/4/) | Purport extract rechecked | Bhakti reveals the personal Absolute and His controlled energies. | bhakti-yoga; internal, external and marginal energies | Upaniṣads; Bhagavad-gītā |
 | [5](https://vedabase.io/en/library/sb/1/7/5/) | Purport extract rechecked | The conditioned soul is subject to illusion; the Lord guides through inner and outer spiritual instruction. | jīva; Paramātmā; guru; māyā | Kena Upaniṣad |
 | [6](https://vedabase.io/en/library/sb/1/7/6/) | Purport extract rechecked | Devotional practice mitigates unwanted suffering; realization depends on bhakti and divine mercy. | anartha; hearing; chanting | No specific reference in inspected extract |
-| [7](https://vedabase.io/en/library/sb/1/7/7/) | Purport extract rechecked | Hearing about Kṛṣṇa establishes contact with Him and counteracts material identification. | śravaṇa; śoka; moha; bhaya | No specific reference in inspected extract |
+| [7](https://vedabase.io/en/library/sb/1/7/7/) | Purport extract rechecked | Hearing about Kṛṣṇa establishes contact with Him and counteracts material identification. | śravaṇa; śoka; moha; bhaya | Bhagavad-gītā (work-level; living entities described as prakṛti) |
 | [8](https://vedabase.io/en/library/sb/1/7/8/) | Confirmed present · current review | The Bhāgavatam serves as the natural commentary on Vedānta and benefits liberated and worldly readers. | nivṛtti-mārga; pravṛtti-mārga | Brahma-sūtra (work-level reference) |
 | [9](https://vedabase.io/en/library/sb/1/7/9/) | Confirmed present · current review | The Bhāgavatam offers further spiritual study even to self-realized sages. | ātmārāma; karmī |  |
 | [10](https://vedabase.io/en/library/sb/1/7/10/) | Purport extract rechecked | Unalloyed devotion transcends personal gain; Kṛṣṇa’s qualities attract liberated souls. | ātmārāma; sādhana-bhakti; rasa | Hari-bhakti-sudhodaya |
@@ -25,7 +25,7 @@
 | [20](https://vedabase.io/en/library/sb/1/7/20/) | Confirmed present · current review | Prabhupāda distinguishes subtle material processes from gross manipulation. | Subtle material activity | No specific citation |
 | [21](https://vedabase.io/en/library/sb/1/7/21/) | No separate purport | | | |
 | [22](https://vedabase.io/en/library/sb/1/7/22/) | Purport extract rechecked | Kṛṣṇa grants fearlessness; the realized spiritual master conveys His mercy. | abhaya; guru; Arjuna | No specific source named |
-| [23](https://vedabase.io/en/library/sb/1/7/23/) | Purport extract rechecked | The personal Absolute possesses spiritual variety and governs His energies. | cit-śakti; kaivalya | No specific reference in inspected extract |
+| [23](https://vedabase.io/en/library/sb/1/7/23/) | Purport extract rechecked | The personal Absolute possesses spiritual variety and governs His energies. | cit-śakti; kaivalya | Bhagavad-gītā (work-level; surrender and release from ignorance) |
 | [24](https://vedabase.io/en/library/sb/1/7/24/) | Purport extract rechecked | The Lord descends out of mercy to restore conditioned souls to service. | śreyas; māyā | No specific source named |
 | [25](https://vedabase.io/en/library/sb/1/7/25/) | Purport extract rechecked | The Lord’s special affection for devotees is transcendental, not mundane favoritism. | avatāra; ananya-bhāva | No specific source named |
 | [26](https://vedabase.io/en/library/sb/1/7/26/) | Confirmed present · current review | Even as Kṛṣṇa’s intimate friend, Arjuna observes the etiquette of respectful prayer before presenting a question. | deva-deva; Arjuna | No specific citation |

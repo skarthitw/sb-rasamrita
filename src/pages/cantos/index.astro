@@ -1,0 +1,6 @@
+---
+import Base from '../../layouts/Base.astro';
+import {cantos} from '../../data/library';
+const base=import.meta.env.BASE_URL;
+---
+<Base title="Canto Explorer"><section class="chapter-hero"><div class="shell"><span class="eyebrow">EXPLORE</span><h1>The twelve cantos</h1><p>One journey through Śrīmad-Bhāgavatam. The First Canto contains our Golden Chapter pilot; other studies remain planned.</p></div></section><section class="section"><div class="shell"><div class="grid grid-3">{cantos.map(c=><article class="card"><span class="canto-num">{String(c.number).padStart(2,'0')}</span><h3>{c.title}</h3><p>{c.focus}</p><span class:list={['status',c.number===1?'pilot':'']}>{c.status}</span>{c.number===1&&<p><a href={base+'chapter/1-7/'}>Explore Chapter 7 →</a></p>}</article>)}</div></div></section></Base>

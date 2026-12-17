@@ -1,0 +1,6 @@
+---
+import Base from '../../layouts/Base.astro';
+import {entries} from '../../data/library';
+const base=import.meta.env.BASE_URL;
+---
+<Base title="Share"><section class="chapter-hero"><div class="shell"><span class="eyebrow">PRACHĀRA</span><h1>Share a treasure of the Bhāgavatam</h1><p>Thoughtfully prepared insights with clear links to the original scripture.</p></div></section><section class="section"><div class="shell"><div class="intro"><h2>Discover. Reflect. Share.</h2><p>Select a discovery and share its permalink. We avoid unlicensed BBT images and unverified attributed quotations.</p></div><div class="grid grid-3">{entries.filter(e=>['chapter','theme','discovery'].includes(e.kind)).map(e=><div class="card"><small class="kicker">{e.kind}</small><h3>{e.title}</h3><p>{e.teaser}</p><p><a href={base+'entry/'+e.id.toLowerCase()+'/'}>Read insight ↗</a></p><button class="btn btn-outline share-btn" data-path={base+'entry/'+e.id.toLowerCase()+'/'}>Copy link</button></div>)}</div></div></section><script>document.querySelectorAll('.share-btn').forEach(b=>b.addEventListener('click',async()=>{const url=new URL(b.getAttribute('data-path'),location.origin).href;try{await navigator.clipboard.writeText(url);b.textContent='Copied';}catch{b.textContent='Open and copy article link';}}));</script></Base>

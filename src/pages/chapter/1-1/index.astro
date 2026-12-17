@@ -1,0 +1,11 @@
+---
+import ChapterReading from '../../../components/ChapterReading.astro';
+const base=import.meta.env.BASE_URL;
+const groups=[{title:'Overview',description:'Chapter orientation',links:[{label:'Teaching map',id:'story-map'}]},{title:'Verses',description:'Individual study',links:[{label:'Verse atlas',id:'verse-atlas'}]},{title:'Remember',description:'Recall practice',links:[{label:'Recall questions',id:'smaranam-quiz'}]}];
+const movements=[['1–3','The purpose of the Bhāgavatam',1],['4–8','The assembly and its teacher',4],['9–13','Questions for universal welfare',9],['14–20','The attraction of divine hearing',14],['21–23','Guidance in Kali-yuga',21]] as const;
+const quiz=[['Who leads the assembly?','Śaunaka',4],['Who is the speaker approached by the sages?','Sūta Gosvāmī',5],['What image is used for the Vedic literature in verse 3?','A desire tree',3],['What river is mentioned in the comparison with saintly association?','The Ganges',15],['What metaphor describes Sūta’s guidance?','A ship’s captain',22]] as const;
+---
+<ChapterReading reference="ŚB 1.1" title="Questions by the Sages" description="The opening meditation and the inquiries that set the direction of the Bhāgavatam." verseCount={23} versePath={base+'verse/1-1/'} source="https://vedabase.io/en/library/sb/1/1/" highlights={[1,2,3,8,9,11,12,17,18,19,22,23]} groups={groups} status="Translation-level study · purport research pending">
+<div slot="overview"><h2 id="story-map">Five movements of the chapter</h2><div class="grid grid-2">{movements.map(([range,title,n])=><article class="card"><small class="kicker">ŚB 1.1.{range}</small><h3>{title}</h3><a href={base+'verse/1-1/'+n+'/'}>Begin study →</a></article>)}</div><p class="source-note">Editorial study questions grounded in the chapter translations; detailed purport and cross-scripture research pending.</p></div>
+<h2 id="smaranam-quiz">Smaraṇam — five recall questions</h2>{quiz.map(([q,a,n])=><details class="card"><summary>{q}</summary><p>{a} · <a href={'https://vedabase.io/en/library/sb/1/1/'+n+'/'}>ŚB 1.1.{n}</a></p></details>)}<p><a href={base+'chapter/1-2/'}>Continue to Chapter 2 →</a></p>
+</ChapterReading>

@@ -139,3 +139,41 @@ export const studies=[
     "reflection": "Continue into the next chapters seeking the answer."
   }
 ];
+
+export const purports=[
+  {
+    "n": 1,
+    "teaching": "Kṛṣṇa is the original source; Vyāsa composed the Bhāgavatam under Nārada’s guidance after his earlier literary work left him dissatisfied.",
+    "concepts": "Vāsudeva, Absolute Truth, Vyāsa, Nārada",
+    "sources": "Kṛṣṇa-sandarbha; Brahma-saṁhitā; Bhagavad-gītā; Padma Purāṇa (work-level mentions)",
+    "status": "Selected purport insight reviewed"
+  },
+  {
+    "n": 2,
+    "teaching": "The purport contrasts competitive pursuit of enjoyment with the nonenvious devotee’s concern for everyone’s welfare.",
+    "concepts": "Pure devotion, nonenvy, dharma",
+    "sources": "",
+    "status": "Selected purport insight reviewed"
+  },
+  {
+    "n": 3,
+    "teaching": "The purport enumerates twelve rasas and distinguishes five primary relationships from seven indirect expressions of affection.",
+    "concepts": "Rasa, Śukadeva, spiritual relationships",
+    "sources": "",
+    "status": "Selected purport insight reviewed"
+  },
+  {
+    "n": 4,
+    "teaching": "The purport describes the second recitation at Naimiṣāraṇya and connects sacrifice for Viṣṇu with universal welfare through the analogy of nourishing a tree at its root.",
+    "concepts": "Naimiṣāraṇya, sacrifice, Viṣṇu",
+    "sources": "Vāyavīya Tantra; Varāha Purāṇa; Bhagavad-gītā (work-level mentions)",
+    "status": "Selected purport insight reviewed"
+  },
+  {
+    "n": 5,
+    "teaching": "The vyāsāsana represents faithful transmission of Vyāsa’s teaching. Respectful questions are encouraged rather than a challenging attitude.",
+    "concepts": "Vyāsāsana, disciplic succession, hearing",
+    "sources": "Bhagavad-gītā (work-level mention)",
+    "status": "Selected purport insight reviewed"
+  }
+];

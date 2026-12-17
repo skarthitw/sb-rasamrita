@@ -1,0 +1,10 @@
+---
+const {groups}=Astro.props as {groups:{title:string;description:string;links:{label:string;id:string}[]}[]};
+---
+<nav class="chapter-workspace" aria-label="Chapter workspace"><div class="workspace-inner">{groups.map(g=><details><summary>{g.title}</summary><div class="workspace-menu"><p>{g.description}</p>{g.links.map(l=><a href={'#'+l.id}>{l.label}</a>)}</div></details>)}</div></nav>
+<style>
+.chapter-workspace{display:block;position:sticky;top:75px;z-index:15;background:#fffdf8;border-bottom:1px solid #e0d2b8}.workspace-inner{max-width:1150px;margin:auto;display:flex;justify-content:center;gap:8px;padding:9px 12px;flex-wrap:wrap}.chapter-workspace details{position:relative}.chapter-workspace summary{cursor:pointer;padding:8px 12px;font-weight:700;font-size:.85rem;color:#173b30;border-radius:6px;list-style:none}.chapter-workspace summary::after{content:' ▾';color:#99723c}.chapter-workspace details[open] summary{background:#173b30;color:white}.workspace-menu{position:absolute;top:100%;left:0;width:250px;max-width:85vw;background:#fffdf8;border:1px solid #d8c8aa;box-shadow:0 12px 30px #173b3020;border-radius:8px;padding:12px}.workspace-menu p{font-size:.8rem;color:#63776d;margin:0 0 8px}.workspace-menu a{display:block;padding:8px;font-size:.85rem;text-decoration:none}.workspace-menu a:hover{background:#f0e5d4}@media(max-width:700px){.workspace-inner{gap:2px;padding:5px}.chapter-workspace summary{padding:6px 8px;font-size:.75rem}.chapter-workspace details{position:static}.workspace-menu{left:10px;right:10px;width:auto;max-width:none}.chapter-workspace{top:75px}}
+</style>
+<script>
+document.querySelectorAll<HTMLDetailsElement>('.chapter-workspace details').forEach(d=>{d.addEventListener('toggle',()=>{if(d.open)document.querySelectorAll<HTMLDetailsElement>('.chapter-workspace details').forEach(o=>{if(o!==d)o.open=false})});d.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{d.open=false}))});
+</script>

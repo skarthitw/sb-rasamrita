@@ -1,6 +1,6 @@
 # Purport Intelligence Register — ŚB 1.7
 
-56 source passages. Current reviews confirm sixteen purports; 14 earlier studies are recorded separately and not independently revalidated in this pass. Five passages (15, 17, 21, 28, 29) have no separate purport. Blank fields are not evidence of absence. Editorial summaries, not quotations.
+56 source passages. Current reviews record 32 purport studies; 14 earlier studies are recorded separately and not independently revalidated in this pass. Nine passages (15, 17, 21, 28, 29, 38, 50, 51, 57) are recorded without separate purports; 58 is a colophon. Earlier batch findings remain subject to revalidation. Blank fields are not evidence of absence. Editorial summaries, not quotations.
 
 | Passage | Status | Central teaching | Concepts / personalities | Supporting source named |
 |---|---|---|---|---|
@@ -35,28 +35,28 @@
 | [30](https://vedabase.io/en/library/sb/1/7/30/) | Confirmed present · current review | The purport compares the extraordinary heat to the fire of cosmic dissolution. | arka; cosmic dissolution | No specific citation |
 | [31](https://vedabase.io/en/library/sb/1/7/31/) | Confirmed present · current review | Prabhupāda describes inhabited upper, intermediate and lower planetary regions within Bhāgavata cosmology. | sāṁvartaka; tri-loka | No specific citation |
 | [32](https://vedabase.io/en/library/sb/1/7/32/) | Confirmed present · current review | Material nature operates under the Lord’s direction; creation and destruction depend on His sanction. | Vāsudeva; divine sanction | Bhagavad-gītā (work-level reference) |
-| [33](https://vedabase.io/en/library/sb/1/7/33/) | Not individually inspected |  |  |  |
-| [34](https://vedabase.io/en/library/sb/1/7/34/) | Not individually inspected |  |  |  |
-| [35](https://vedabase.io/en/library/sb/1/7/35/) | Not individually inspected |  |  |  |
-| [36](https://vedabase.io/en/library/sb/1/7/36/) | Not individually inspected |  |  |  |
-| [37](https://vedabase.io/en/library/sb/1/7/37/) | Not individually inspected |  |  |  |
-| [38](https://vedabase.io/en/library/sb/1/7/38/) | Not individually inspected |  |  |  |
-| [39](https://vedabase.io/en/library/sb/1/7/39/) | Not individually inspected |  |  |  |
+| [33](https://vedabase.io/en/library/sb/1/7/33/) | Confirmed present · current review | Śrīdhara Svāmī explains Arjuna’s arrest of Aśvatthāmā as duty; ancestry does not excuse degraded conduct. | dharma; Kṛpī; Gautama | Śrīdhara Svāmī |
+| [34](https://vedabase.io/en/library/sb/1/7/34/) | Confirmed present · current review | The Lord’s anger is beyond material modes and expresses His concern for His devotee. | ambujekṣaṇaḥ; transcendence | No specific source named |
+| [35](https://vedabase.io/en/library/sb/1/7/35/) | Confirmed present · current review | The high-court judge analogy distinguishes inherited relationship from acquired brahminical qualification. | brahma-bandhu | Śāstra (general) |
+| [36](https://vedabase.io/en/library/sb/1/7/36/) | Confirmed present · current review | The purport explains restraints on warfare in its scriptural context, particularly protection of nonresisting persons. | dharma-vit | No specific source named |
+| [37](https://vedabase.io/en/library/sb/1/7/37/) | Confirmed present · current review | Prabhupāda discusses state punishment and karmic responsibility, including participation in animal slaughter. This is scriptural exposition, not modern legal advice. | śreyas; karma | Manu; smṛti-śāstras |
+| [38](https://vedabase.io/en/library/sb/1/7/38/) | No separate purport | | | |
+| [39](https://vedabase.io/en/library/sb/1/7/39/) | Confirmed present · current review | The Pāṇḍavas respected Droṇa even on the opposing side; his son’s conduct brought discredit upon his family. | dvija; Droṇa; Duryodhana | Śāstra (general) |
 | [40](https://vedabase.io/en/library/sb/1/7/40/) | Previously studied · recheck pending |  |  |  |
-| [41](https://vedabase.io/en/library/sb/1/7/41/) | Not individually inspected |  |  |  |
-| [42](https://vedabase.io/en/library/sb/1/7/42/) | Not individually inspected |  |  |  |
-| [43](https://vedabase.io/en/library/sb/1/7/43/) | Not individually inspected |  |  |  |
-| [44](https://vedabase.io/en/library/sb/1/7/44/) | Not individually inspected |  |  |  |
-| [45](https://vedabase.io/en/library/sb/1/7/45/) | Not individually inspected |  |  |  |
-| [46](https://vedabase.io/en/library/sb/1/7/46/) | Not individually inspected |  |  |  |
+| [41](https://vedabase.io/en/library/sb/1/7/41/) | Confirmed present · current review | Arjuna’s friendship illustrates personal devotion; sincere bhakti-yoga opens the way to affectionate association with the Lord. | bhakti-yoga; friendship; service; parental and conjugal affection | Bhagavad-gītā (work-level) |
+| [42](https://vedabase.io/en/library/sb/1/7/42/) | Confirmed present · current review | Draupadī’s courtesy is discussed alongside the need to judge merit with discernment. The purport also contains historical gender generalizations; this summary does not present them as empirical facts. | vāma-svabhāvā; Draupadī | No specific source named |
+| [43](https://vedabase.io/en/library/sb/1/7/43/) | Confirmed present · current review | Prabhupāda distinguishes customary respect from actual qualification and discusses rejection of an unworthy teacher. | ācārya; guru; brahma-bandhu | Revealed scripture (general) |
+| [44](https://vedabase.io/en/library/sb/1/7/44/) | Confirmed present · current review | Draupadī recalls Droṇa’s instruction. The purport discusses the teaching vocation of a brāhmaṇa and cites Daśaratha in its account of scriptural military knowledge. | dhanur-veda; Droṇa; Daśaratha | Rāmāyaṇa (work-level) |
+| [45](https://vedabase.io/en/library/sb/1/7/45/) | Confirmed present · current review | Draupadī regards Aśvatthāmā as Droṇa’s representative and considers Kṛpī’s situation. The purport discusses historical satī customs; this is not a recommendation to practice them. | Kṛpī; Kṛpācārya; Droṇa | Revealed scripture (general) |
+| [46](https://vedabase.io/en/library/sb/1/7/46/) | Confirmed present · current review | Prabhupāda emphasizes care in dealings with respected families because even a slight insult may cause grief. | dharma-jña | No specific source named |
 | [47](https://vedabase.io/en/library/sb/1/7/47/) | Previously studied · recheck pending |  |  |  |
-| [48](https://vedabase.io/en/library/sb/1/7/48/) | Not individually inspected |  |  |  |
+| [48](https://vedabase.io/en/library/sb/1/7/48/) | Confirmed present · current review | The purport describes the esteem accorded the spiritually advanced brāhmaṇa order within the traditional social framework. | brahma-kula; varṇa | No specific source named |
 | [49](https://vedabase.io/en/library/sb/1/7/49/) | Previously studied · recheck pending |  |  |  |
-| [50](https://vedabase.io/en/library/sb/1/7/50/) | Not individually inspected |  |  |  |
-| [51](https://vedabase.io/en/library/sb/1/7/51/) | Not individually inspected |  |  |  |
-| [52](https://vedabase.io/en/library/sb/1/7/52/) | Not individually inspected |  |  |  |
-| [53-54](https://vedabase.io/en/library/sb/1/7/53-54/) | Not individually inspected |  |  |  |
+| [50](https://vedabase.io/en/library/sb/1/7/50/) | No separate purport | | | |
+| [51](https://vedabase.io/en/library/sb/1/7/51/) | No separate purport | | | |
+| [52](https://vedabase.io/en/library/sb/1/7/52/) | Confirmed present · current review | Drawing on Śrīdhara Svāmī, Prabhupāda explains the four-armed designation and distinguishes original Kṛṣṇa from His Nārāyaṇa feature. The imagined scene in the purport is not presented as explicit verse narration. | catur-bhujaḥ; Nārāyaṇa; Vaikuṇṭha; Kṛṣṇaloka | Śrīdhara Svāmī; viśva-rūpa episode (no verse specified) |
+| [53-54](https://vedabase.io/en/library/sb/1/7/53-54/) | Confirmed present · current review | Arjuna faces conflicting scriptural obligations and his promise to Draupadī; Kṛṣṇa supplies the solution. | brahma-bandhu; ātatāyī; anuśāsanam | Manu (no verse specified) |
 | [55](https://vedabase.io/en/library/sb/1/7/55/) | Previously studied · recheck pending |  |  |  |
-| [56](https://vedabase.io/en/library/sb/1/7/56/) | Not individually inspected |  |  |  |
-| [57](https://vedabase.io/en/library/sb/1/7/57/) | Not individually inspected |  |  |  |
-| [58](https://vedabase.io/en/library/sb/1/7/58/) | Not individually inspected |  |  |  |
+| [56](https://vedabase.io/en/library/sb/1/7/56/) | Confirmed present · current review | Prabhupāda explains how the punishment fulfilled the apparently contradictory requirements without physical execution. | Aśvatthāmā; Kṛṣṇa; Arjuna | No specific source named |
+| [57](https://vedabase.io/en/library/sb/1/7/57/) | No separate purport | | | |
+| [58](https://vedabase.io/en/library/sb/1/7/58/) | Chapter colophon only | End of chapter | | |

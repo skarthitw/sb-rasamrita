@@ -1,10 +1,13 @@
 ---
 import Base from '../../../layouts/Base.astro';
+import {versePurports} from '../../../data/verse-purports';
 import {verseStudies} from '../../../data/verse-studies';
 export function getStaticPaths(){return Array.from({length:58},(_,i)=>({params:{number:String(i+1)}}));}
 const n=Number(Astro.params.number);
 const key=n===14?13:n===54?53:n;
 const study=verseStudies.find(r=>r.n===key);
+const purport=versePurports.find(r=>r.n===key);
+const related=verseStudies.filter(r=>r.n!==key&&Math.abs(r.n-key)<=2);
 const passage=key===13?'13-14':key===53?'53-54':String(key);
 const base=import.meta.env.BASE_URL;
 const source='https://vedabase.io/en/library/sb/1/7/'+passage+'/';
@@ -18,5 +21,8 @@ const verseUrl=(v:number)=>base+'verse/1-7/'+v+'/';
 <article class="card source-card"><small class="kicker">PRIMARY SOURCE · ŚB 1.7.{passage}</small><h2>Read the original śloka</h2><p>Sanskrit, transliteration, synonyms, translation and any available purport are at the original source. {passage.includes('-')?'This verse shares a combined source passage.':''}</p><a class="button" href={source}>Open Vedabase ↗</a></article>
 <article class="card"><small class="kicker">NARRATIVE &amp; MEANING</small><h2>{study?.title}</h2><p>{study?.observation}</p><p class="muted">Existing editorial observation; not a direct quotation.</p></article>
 <article class="card"><small class="kicker">CONTEMPLATE</small><h2>Devotional reflection</h2><p>{study?.reflection}</p><p class="muted">Editorial reflection, not a quotation from Śrīla Prabhupāda.</p></article>
-<h2>Explore further</h2><div class="verse-links">{[['Chapter context',anchor],['Purport register','purport-register'],['Personalities','personality-intelligence'],['Sanskrit concepts','tattva-explorer'],['Scripture connections','scripture-intelligence'],['Remembrance quiz','smaranam-quiz']].map(([label,id])=><a class="card" href={chapter+'#'+id}>{label} →</a>)}</div><p class="source-note">These links open chapter-level resources, not verified verse-specific connections. Full verse-level purport and connection research remains pending.</p><nav class="verse-controls" aria-label="Continue reading">{n>1?<a href={verseUrl(n-1)}>← ŚB 1.7.{n-1}</a>:<span/>}<a href={chapter}>Chapter overview</a>{n<58?<a href={verseUrl(n+1)}>ŚB 1.7.{n+1} →</a>:<span/>}</nav></div></section></Base>
-<style>.verse-workspace{display:grid;gap:20px}.verse-controls{display:flex;justify-content:space-between;gap:10px;font-size:.9rem}.source-card{border-top:4px solid #bd955c}.verse-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.verse-links a{font-weight:700;text-decoration:none}.verse-workspace h2{margin:8px 0 12px}.verse-workspace .card p{margin:8px 0}@media(max-width:500px){.verse-links{grid-template-columns:1fr}}</style>
+{purport&&<article class="card"><small class="kicker">PURPORT INTELLIGENCE · ŚB 1.7.{passage}</small><h2>{purport.teaching?'Central teaching':purport.status}</h2>{purport.teaching&&<p>{purport.teaching}</p>}<p class="muted">Provisional register: {purport.status}. Editorial summary, not a quotation; independent validation pending.</p><a href={source}>Check original source ↗</a></article>}
+{purport?.concepts&&<article class="card"><small class="kicker">PASSAGE-SPECIFIC CONCEPTS &amp; PERSONALITIES</small><h2>Key study terms</h2><div class="term-list">{purport.concepts.split(';').map(t=><span>{t.trim()}</span>)}</div><p class="muted">Terms recorded for this passage in the existing research register.</p></article>}
+{purport?.sources&&!/^No specific/.test(purport.sources)&&<article class="card"><small class="kicker">SUPPORTING SOURCES</small><h2>References recorded for this passage</h2><p>{purport.sources}</p><p class="muted">Provisional source inventory; work-level mentions are not exact verse citations.</p></article>}
+<h2>Read in context</h2><div class="verse-links">{related.map(r=><a class="card" href={verseUrl(r.n)}><small>ŚB 1.7.{r.n}</small><br/>{r.title} →</a>)}</div><p><a href={chapter+'#'+anchor}>View this passage in the chapter study →</a></p><nav class="verse-controls" aria-label="Continue reading">{n>1?<a href={verseUrl(n-1)}>← ŚB 1.7.{n-1}</a>:<span/>}<a href={chapter}>Chapter overview</a>{n<58?<a href={verseUrl(n+1)}>ŚB 1.7.{n+1} →</a>:<span/>}</nav></div></section></Base>
+<style>.verse-workspace{display:grid;gap:20px}.verse-controls{display:flex;justify-content:space-between;gap:10px;font-size:.9rem}.source-card{border-top:4px solid #bd955c}.verse-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.verse-links a{font-weight:700;text-decoration:none}.verse-workspace h2{margin:8px 0 12px}.verse-workspace .card p{margin:8px 0}@media(max-width:500px){.verse-links{grid-template-columns:1fr}}.term-list{display:flex;flex-wrap:wrap;gap:8px}.term-list span{background:#f0e5d4;color:#173b30;padding:7px 12px;border-radius:6px}.verse-links small{color:#80602f}</style>

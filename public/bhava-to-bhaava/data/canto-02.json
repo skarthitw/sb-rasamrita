@@ -9,7 +9,7 @@
     "Devotional practice",
     "Smaraṇam"
   ],
-  "warning": "Review draft — Sanskrit, exact quotations and narrative references require independent source verification.",
+  "warning": "Source-checked review draft — all 30 selected Sanskrit excerpts, 29 attributed purport excerpts and chapter-level references checked against Vedabase. PDF reconciliation and final editorial review pending.",
   "pages": [
     {
       "page": 71,
@@ -28,7 +28,7 @@
       "links": [
         {
           "text": "Day 07 | SB 2.1.1–5 | Read on Vedabase",
-          "url": "https://vedabase.io/en/library/sb/2/1/1/",
+          "url": "https://vedabase.io/en/library/sb/2/1/",
           "section": "main"
         },
         {
@@ -42,12 +42,12 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 7,
       "ref": "2.1.1–5",
       "chapter": 1,
-      "url": "https://vedabase.io/en/library/sb/2/1/1/"
+      "url": "https://vedabase.io/en/library/sb/2/1/"
     },
     {
       "page": 72,
@@ -65,8 +65,8 @@
       ],
       "links": [
         {
-          "text": "Day 07 | SB 2.1.6–11 | Read on Vedabase",
-          "url": "https://vedabase.io/en/library/sb/2/1/6/",
+          "text": "Day 07 | SB 2.1.6–14 | Read on Vedabase",
+          "url": "https://vedabase.io/en/library/sb/2/1/",
           "section": "main"
         },
         {
@@ -80,12 +80,12 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 7,
-      "ref": "2.1.6–11",
+      "ref": "2.1.6–14",
       "chapter": 1,
-      "url": "https://vedabase.io/en/library/sb/2/1/6/"
+      "url": "https://vedabase.io/en/library/sb/2/1/"
     },
     {
       "page": 73,
@@ -104,7 +104,7 @@
       "links": [
         {
           "text": "Day 07 | SB 2.1.22–39 | Read on Vedabase",
-          "url": "https://vedabase.io/en/library/sb/2/1/24/",
+          "url": "https://vedabase.io/en/library/sb/2/1/",
           "section": "main"
         },
         {
@@ -118,12 +118,12 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 7,
       "ref": "2.1.22–39",
       "chapter": 1,
-      "url": "https://vedabase.io/en/library/sb/2/1/24/"
+      "url": "https://vedabase.io/en/library/sb/2/1/"
     },
     {
       "page": 74,
@@ -142,7 +142,7 @@
       "links": [
         {
           "text": "Day 07 | SB 2.2.1–7 | Read on Vedabase",
-          "url": "https://vedabase.io/en/library/sb/2/2/3/",
+          "url": "https://vedabase.io/en/library/sb/2/2/",
           "section": "main"
         },
         {
@@ -156,12 +156,12 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 7,
       "ref": "2.2.1–7",
       "chapter": 2,
-      "url": "https://vedabase.io/en/library/sb/2/2/3/"
+      "url": "https://vedabase.io/en/library/sb/2/2/"
     },
     {
       "page": 75,
@@ -180,7 +180,7 @@
       "links": [
         {
           "text": "Day 07 | SB 2.2.8–14 | Read on Vedabase",
-          "url": "https://vedabase.io/en/library/sb/2/2/8/",
+          "url": "https://vedabase.io/en/library/sb/2/2/",
           "section": "main"
         },
         {
@@ -194,12 +194,12 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 7,
       "ref": "2.2.8–14",
       "chapter": 2,
-      "url": "https://vedabase.io/en/library/sb/2/2/8/"
+      "url": "https://vedabase.io/en/library/sb/2/2/"
     },
     {
       "page": 76,
@@ -218,7 +218,7 @@
       "links": [
         {
           "text": "Day 07 | SB 2.2.15–31 | Read on Vedabase",
-          "url": "https://vedabase.io/en/library/sb/2/2/31/",
+          "url": "https://vedabase.io/en/library/sb/2/2/",
           "section": "main"
         },
         {
@@ -232,12 +232,12 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 7,
       "ref": "2.2.15–31",
       "chapter": 2,
-      "url": "https://vedabase.io/en/library/sb/2/2/31/"
+      "url": "https://vedabase.io/en/library/sb/2/2/"
     },
     {
       "page": 77,
@@ -270,7 +270,7 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 7,
       "ref": "2.3.1–9",
@@ -308,7 +308,7 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 7,
       "ref": "2.3.10–12",
@@ -346,7 +346,7 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 8,
       "ref": "2.3.17–25",
@@ -384,7 +384,7 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 8,
       "ref": "2.4.1–10",
@@ -422,10 +422,10 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 8,
-      "ref": "2.4.11–14",
+      "ref": "2.4.11–14, 19–24",
       "chapter": 4,
       "url": "https://vedabase.io/en/library/sb/2/4/"
     },
@@ -460,7 +460,7 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 8,
       "ref": "2.4.15–18",
@@ -498,7 +498,7 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 8,
       "ref": "2.5.1–8",
@@ -536,7 +536,7 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 8,
       "ref": "2.5.9–17",
@@ -574,7 +574,7 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 8,
       "ref": "2.5.18–42",
@@ -612,7 +612,7 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 8,
       "ref": "2.6.1–15",
@@ -650,7 +650,7 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 8,
       "ref": "2.6.16–29",
@@ -688,7 +688,7 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 8,
       "ref": "2.6.30–46",
@@ -731,7 +731,7 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 8,
       "ref": "2.7.1",
@@ -769,7 +769,7 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 9,
       "ref": "2.7.2–38",
@@ -807,7 +807,7 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 9,
       "ref": "2.7.39–47",
@@ -845,7 +845,7 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 9,
       "ref": "2.8.1–6",
@@ -883,7 +883,7 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 9,
       "ref": "2.8.7–23",
@@ -921,7 +921,7 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 9,
       "ref": "2.8.24–29",
@@ -959,7 +959,7 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 9,
       "ref": "2.9.5–9",
@@ -997,7 +997,7 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 9,
       "ref": "2.9.10–18",
@@ -1035,7 +1035,7 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 9,
       "ref": "2.9.32–36",
@@ -1047,7 +1047,7 @@
       "title": "The Ten Subjects of Bhāgavatam",
       "canto": 2,
       "sections": [
-        "Śukadeva organizes Bhāgavatam around ten subjects: creation, secondary creation, maintenance, protection, impetus, Manus, accounts of the Lord, dissolution, liberation and supreme shelter. Verse 2 explains that the other nine illuminate the tenth. The text is therefore not a collection of disconnected histories or cosmological descriptions. Its diverse teachings guide the reader toward the Absolute Truth. This framework can help us remember the purpose of studying each chapter, even when its immediate subject seems remote from our daily concerns.",
+        "Śukadeva organizes Bhāgavatam around ten subjects: creation, secondary creation, the right situation of living beings, divine protection, impetus, Manus, accounts of the Lord, dissolution, liberation and supreme shelter. Verse 2 explains that the other nine illuminate the tenth. The text is therefore not a collection of disconnected histories or cosmological descriptions. Its diverse teachings guide the reader toward the Absolute Truth. This framework can help us remember the purpose of studying each chapter, even when its immediate subject seems remote from our daily concerns.",
         "The nine other subjects illuminate āśraya, the ultimate shelter.",
         "daśamasya viśuddhy-arthaṁ / navānām iha lakṣaṇam (SB 2.10.2)",
         "No purport is present at SB 2.10.2. See the related purport to SB 2.10.7 for the identity of the ultimate shelter.",
@@ -1073,7 +1073,7 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 9,
       "ref": "2.10.1–7",
@@ -1111,7 +1111,7 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 9,
       "ref": "2.10.8–45",
@@ -1130,7 +1130,7 @@
         "From seeking ultimate security in temporary things to taking shelter of Kṛṣṇa.",
         "Let every responsibility become an opportunity to remember and serve Him.",
         "Offer a prayer of surrender before beginning your duties.",
-        "Who is the ultimate shelter revealed by Bhāgavatam? Lord Śrī Kṛṣṇa.\n\n\n\n\n\n\n\n\n\n"
+        "Who is the ultimate shelter revealed by Bhāgavatam? Lord Śrī Kṛṣṇa."
       ],
       "links": [
         {
@@ -1149,7 +1149,7 @@
           "section": "Nail-on-the-head purport"
         }
       ],
-      "status": "review draft",
+      "status": "source-checked review draft",
       "prayer": "",
       "day": 9,
       "ref": "2.10.7",

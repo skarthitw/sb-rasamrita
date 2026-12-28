@@ -19,10 +19,11 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Generate and validate Canto 2 PDF
+      - name: Generate and validate Canto 2 and Canto 3 PDFs
         run: |
           python -m pip install reportlab pymupdf
           python scripts/build-canto-02-pdf.py
+          python scripts/build-canto-03-pdf.py
       - run: npm install
       - run: npm run check && npm run build
       - uses: actions/upload-pages-artifact@v3
